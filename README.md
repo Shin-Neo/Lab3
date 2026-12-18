@@ -220,7 +220,7 @@ Trong tương lai, ứng dụng có thể được cải thiện bằng cách:
 - UI Framework: Jetpack Compose
 - IDE: Android Studio
 
-GitHub: https://github.com/Shin-Neo/Calculator
+GitHub: https://github.com/Shin-Neo/Lab3
 
 ---
 
